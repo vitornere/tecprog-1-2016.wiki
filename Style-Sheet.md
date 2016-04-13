@@ -82,7 +82,7 @@ public class Client {
 }
 ```
 
-##8. Methods:
+##7. Methods:
 
 * The methods should open keys always in the same line of the method signature;
 * Every comma within the parameter should have a space before and after;
@@ -102,7 +102,7 @@ public class Client {
 	}
 ```
 
-##7. Attributes:
+##8. Attributes:
 
 * The attributes must have qualifiers access "private";
 * Attribute names must be representative (no abbreviation);
