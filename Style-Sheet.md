@@ -194,7 +194,7 @@ In parameters, the line breaker (if necessary) must be after a comma.
 
 [NOVO]
 ```java
-	public Cliente(String name, String cpf, String registration,
+	public Client(String name, String cpf, String registration,
 			String phone, String email){
 	 /* Methods code. */
 	}
