@@ -81,9 +81,9 @@ public class Client {
 	/* Class code. */
 }
 ```
-##7. Variables:
+##7. Attributes:
 
-####7.1 Attributes
+####7.1 Variables
 * The attributes must have qualifiers access "private";
 * Attribute names must be representative (no abbreviation);
 * They can't have special characters.
