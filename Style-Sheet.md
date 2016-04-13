@@ -17,29 +17,22 @@ The entire project file content must be named in English and the name of the Jav
 * Imports;
 * Class and it's methods.
 
+[NOVO]
+
 ```java
-package calledParliamentary.DAO.conectionClass;
+package SisRes.Persistence.StudentDAO;
 
-import java.net.MalformedURLException;
-import java.net.URL;
-import java.net.UnknownHostException;
-import java.rmi.RemoteException;
-import java.util.ArrayList;
-import javax.xml.rpc.ServiceException;
-import org.apache.axis.message.MessageElement;
-import org.w3c.dom.NodeList;
-import calledParliamentary.model.Deputies;
-import calledParliamentary.model.Parties;
-import calledParliamentary.Deputies.DeputiesLocator;
-import calledParliamentary.Deputies.DeputiesSoapStub;
-import calledParliamentary.Deputies.GetDeputiesCDResponseGetDeputiesCDResult;
-import calledParliamentary.Deputies.GetPartiesCDResponseGetrPartiesCDResult;
+import model.Student;
 
-public class ConectionDeputies {
+import java.sql.*;
+import java.util.Vector;
 
-	public ConectionDeputies() {
+import exception.ClientException;
 
-	}
+public class StudentDAO {
+
+		private StudentDAO() {
+		}
 ```
 
 ##4. Package:
@@ -50,8 +43,9 @@ _nameOfApplication.Layer.ClassName_
 
 The use should be avoided *.
 
+[NOVO]
 ```java
-package calledParliamentary.DAO.classesDeConexao;
+package SisRes.Model.Reserve;
 ```
 
 ##5. Import:
@@ -59,49 +53,60 @@ package calledParliamentary.DAO.classesDeConexao;
 * Packages are declared after any initial comment in a source file;
 * Packages of the type "java." are listed first, followed by the Java class extensions (packet type "Javax."), the packets of specified classes, other system APIs used and,  finally, project packages.
 
+[NOVO]
 ```java
-import java.net.MalformedURLException;
-import java.net.URL;
-import java.net.UnknownHostException;
-import java.rmi.RemoteException;
-import java.util.ArrayList;
-import javax.xml.rpc.ServiceException;
-import org.apache.axis.message.MessageElement;
-import org.w3c.dom.NodeList;
-import calledParliamentary.model.Deputies;
-import calledParliamentary.model.Parties;
-import calledParliamentary.Deputies.DeputiesLocator;
-import calledParliamentary.Deputies.DeputiesSoapStub;
-import calledParliamentary.Deputies.GetDeputiesCDResponseGetDeputiesCDResult;
-import calledParliamentary.Deputies.GetPartiesCDResponseGetrPartiesCDResult;
+import java.sql.SQLException;
+import java.util.Vector;
+import Persistence.ClassDAO;
+import Exception.PatrimonyException;
+import Model.Class;
 ```
 
 ##6. Class:
 
-The classes name must begin with capital letter in the singular and never be abbreviated. In case of multiple words each word must begin with capital letter and it is not allowed to use any special characters, only the alphabet letters. 
+The classes name must begin with capital letter in the singular and never be abbreviated. In case of multiple words each word must begin with capital letter and it is not allowed to use any special characters, only the alphabet letters.
 
+The functional order of the components of the class are:
+
+* Constants
+* Attributes of the class
+* Attributes of the instance
+* Constructors
+* Main methods
+* Helper methods
+ 
+[NOVO]
 ```java
-public class Deputy {
+public class Client {
 	/* Class code. */
 }
 ```
-##7. Declaration of variables:
+##7. Variables:
 
-####7.1 Variables
-Variables should be created without abbreviations and all the words with initial capital letter to distinguish from each other except the first.
+####7.1 Attributes
+* The attributes must have qualifiers access "private";
+* Attribute names must be representative (no abbreviation);
+* They can't have special characters.
+* For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
 
+[NOVO]
 ```java
-                int totalSessions = 0;
-		int totalAssistedSessions = 0;
+        private String name;
+        private String cpf;
+        private String phone;
+        private String email;
+        protected String registration;
 ```
 
 ####7.2 Constant
-Constants should be created without abbreviations and with all your capital letters;
+Constants should be created without abbreviations and with capital letters;
 The name of the variable should represent the meaning of vairavel in question;
-It should be created only by a constant line.
+It should be created only by a constant line. In case of constant names with two names, 
+they need to be separated with the underscore.
 
+[NOVO]
 ```java
-	public static final double PASSAPORCENTAGE = 100.0;
+	private final String INVALID_NAME = "Nome Invalido.";
 ```
 
 ##8. Methods:
@@ -116,73 +121,60 @@ It should be created only by a constant line.
  * To compound words, the first letter of each word should be capitalized, with the exception of the first;
  * Access qualifiers must be "public" or "protected".
 
+[NOVO]
 ```java
-public Deputy (int parliamentary_code , int registration , int registerCode , String civil_name , 
-               String treatment_name , String sex , String federative_unit , String political_party ,
-               String office_number , String attachment , String number , String email) {
+	public Cliente(String name, String cpf, String registration,
+			String phone, String email){
 	 /* Methods code. */
-}
-```
-##9. Attributes:
-
-* The attributes must have qualifiers access "private";
-* Attribute names must be representative;
-* To compound words, they should be separated by underscores.
-
-```java
-public class Deputy {
-	
-	/* Atributs to our class. */
-	private int code;
-	private int registration;
-	private int registerCode;
-	private String civil_name;
-	private String treatment_name;
-	private String sex;
-	private String federative_unit;
-	private String political_party;
-	private String office_number;
-	private String attachment;
-	private String number;
-	private String email;
-}
+	}
 ```
 
-##10. Keys & Indent:
+##9. Keys & Indent:
 
-####10.1 General Rules
+####9.1 General Rules
 
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces.
 
-[COLOCAR EXEMPLO]
+[NOVO]
+```java
+for(int i = 0; i < 3; i++){
+	if(i == 0){
+	}
+	else {
+	}	
+}
+```
 
-####10.2 Blank Lines
+####9.2 Blank Lines
 
 The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line.
 
+[NOVO]
 ```java
-package calledParliamentary.DAO.conectionClass;
+package SisRes.Control.KeppClass;
 
-import java.net.MalformedURLException;
-import java.net.URL;
+import java.sql.SQLException;
+import java.util.Vector;
 ```
 
-####10.3 Blank Spaces
+####9.3 Blank Spaces
 
 Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
 
+[NOVO]
 ```java
- for(int i = 0; i < lista.size(); i++) {
-		double percent = (((double)(i) / (double)lista.size()) * 100.0);
-
-		System.out.println(i + "- " + percent + "%");
-		Calendar hoje = new GregorianCalendar();
-
-		SimpleDateFormat df = new SimpleDateFormat();
-		df.applyPattern("dd/MM/yyyy");
+for(int i = 0; i < 3; i++){
+	if(i == 0){
+		defaultDate += now[i].substring(0, 
+		        now[i].length() - pieces[i].length()) + pieces[i];
+        }
+	else {
+		defaultDate +=  "/" + now[i].substring(0, 
+			now[i].length() - pieces[i].length()) + pieces[i];
+	}	
 }
 ```
-####10.4 Line Breakers
+####9.4 Line Breakers
 
 Instructions that break the line must be aligned with the operator '+' in the next line.
 
@@ -200,48 +192,24 @@ private String select_id_professor(Professor p){
 
 In parameters, the line breaker (if necessary) must be after a comma.
 
+[NOVO]
 ```java
-    public static org.apache.axis.encoding.Serializer getSerializer(java.lang.String mechType, 
-           java.lang.Class _javaType,  
-           javax.xml.namespace.QName _xmlType) {
-        return 
-          new  org.apache.axis.encoding.ser.BeanSerializer(_javaType, 
-               _xmlType, 
-               typeDesc);
-    }
+	public Cliente(String name, String cpf, String registration,
+			String phone, String email){
+	 /* Methods code. */
+	}
 ```
 
-##11. Comments:
+##10. Comments:
 
-The comments must be initialized first with capital letter. At their end, it must be add a "." to indicate its end. 
-
-```java
-/* Class model of "deputy".
- * Responsible for storing the attributes of a deputy, 
- * as well as their methods.
-*/
-```
-
-To document a method or a class, you must use the type "/** and */".
-
-```java
-    /** 
-     * Get Custom Serializer. 
-     */
-```
-
-in case of more than 2 lines, each line, instead of the first and the last, must begin with " * ". 
+The comments must be initialized first with capital letter. At their end, it must be add a "." to indicate its end. To document a method or a class, you must use the type "/** and */". In case of more than 2 lines, each line, instead of the first and the last, must begin with " * ".
 
 [NOVO]
 ```java
 /**
 * The vector obtained by this method must be converted
 * to vector type that might be used, if necessary.
-* */
+* /
 ```
 
 For comments of a variable, simple technical annotations or to elucidate a certain part of the code must use " // " for short comments and for a long comment write block commentary " /** " and " */ " and each line, instead of the first and the last, must begin with " * ".
-
-```java
-// Use to get a proxy class for DeputadosSoap
-```
