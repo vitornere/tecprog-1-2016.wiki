@@ -160,7 +160,12 @@ All keys must be in the same line of command. The value of a tab must be equival
 
 The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line.
 
-[COLOCAR EXEMPLO]
+```java
+package calledParliamentary.DAO.conectionClass;
+
+import java.net.MalformedURLException;
+import java.net.URL;
+```
 
 ####10.3 Blank Spaces
 
