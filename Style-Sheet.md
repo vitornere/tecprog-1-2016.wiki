@@ -17,33 +17,27 @@ The entire project file content must be named in English and the name of the Jav
 * Imports;
 * Class and it's methods.
 
-[AJUSTAR]
-
 ```java
-package br.com.MDSGPP.ChamadaParlamentar.classesDeConexao;
+package calledParliamentary.DAO.conectionClass;
 
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.net.UnknownHostException;
 import java.rmi.RemoteException;
 import java.util.ArrayList;
-
 import javax.xml.rpc.ServiceException;
-
 import org.apache.axis.message.MessageElement;
 import org.w3c.dom.NodeList;
+import calledParliamentary.model.Deputies;
+import calledParliamentary.model.Parties;
+import calledParliamentary.Deputies.DeputiesLocator;
+import calledParliamentary.Deputies.DeputiesSoapStub;
+import calledParliamentary.Deputies.GetDeputiesCDResponseGetDeputiesCDResult;
+import calledParliamentary.Deputies.GetPartiesCDResponseGetrPartiesCDResult;
 
-import br.com.MDSGPP.ChamadaParlamentar.model.Deputados;
-import br.com.MDSGPP.ChamadaParlamentar.model.Partidos;
-import br.gov.camara.www.SitCamaraWS.Deputados.DeputadosLocator;
-import br.gov.camara.www.SitCamaraWS.Deputados.DeputadosSoapStub;
-import br.gov.camara.www.SitCamaraWS.Deputados.ObterDeputadosResponseObterDeputadosResult;
-import br.gov.camara.www.SitCamaraWS.Deputados.ObterPartidosCDResponseObterPartidosCDResult;
+public class ConectionDeputies {
 
-public class ConexaoComWsDeputados {
-
-	public ConexaoComWsDeputados() {
-
+	public ConectionDeputies() {
 
 	}
 ```
@@ -56,14 +50,31 @@ _nameOfApplication.Layer.ClassName_
 
 The use should be avoided *.
 
-[COLOCAR EXEMPLO]
+```java
+package calledParliamentary.DAO.classesDeConexao;
+```
 
 ##5. Import:
 
 * Packages are declared after any initial comment in a source file;
 * Packages of the type "java." are listed first, followed by the Java class extensions (packet type "Javax."), the packets of specified classes, other system APIs used and,  finally, project packages.
 
-[COLOCAR EXEMPLO]
+```java
+import java.net.MalformedURLException;
+import java.net.URL;
+import java.net.UnknownHostException;
+import java.rmi.RemoteException;
+import java.util.ArrayList;
+import javax.xml.rpc.ServiceException;
+import org.apache.axis.message.MessageElement;
+import org.w3c.dom.NodeList;
+import calledParliamentary.model.Deputies;
+import calledParliamentary.model.Parties;
+import calledParliamentary.Deputies.DeputiesLocator;
+import calledParliamentary.Deputies.DeputiesSoapStub;
+import calledParliamentary.Deputies.GetDeputiesCDResponseGetDeputiesCDResult;
+import calledParliamentary.Deputies.GetPartiesCDResponseGetrPartiesCDResult;
+```
 
 ##6. Class:
 
@@ -79,14 +90,9 @@ public class Deputy {
 ####7.1 Variables
 Variables should be created without abbreviations and all the words with initial capital letter to distinguish from each other except the first.
 
-[AJUSTAR]
 ```java
                 int totalSessions = 0;
 		int totalAssistedSessions = 0;
-		for(int i = 0; i<partido.getEstatisticaDosDeputados().size(); i++) {
-			totalSessions += Integer.parseInt(partido.getEstatisticaDosDeputados().get(i).getTotalSessions());
-			totalAssistedSessions += Integer.parseInt(partido.getEstatisticaDosDeputados().get(i).getNumeroSessao());
-
 ```
 
 ####7.2 Constant
@@ -94,10 +100,8 @@ Constants should be created without abbreviations and with all your capital lett
 The name of the variable should represent the meaning of vairavel in question;
 It should be created only by a constant line.
 
-[AJUSTAR]
-
 ```java
-	public static final double PASSARPORCENTAGEM = 100.0;
+	public static final double PASSAPORCENTAGE = 100.0;
 ```
 
 ##8. Methods:
@@ -178,18 +182,15 @@ Each attribution, with the operator '=' must be followed with an unitary space b
 
 Instructions that break the line must be aligned with the operator '+' in the next line.
  
-[AJUSTAR]
-
 ```java
-	public void adicionaDeputado(ArrayList<Deputados> deputados) throws SQLException {
-		String sql = "insert into deputado(idParlamentar, matricula, ideCadastro, "
-			+ "nomeCivil, nomeDeTratamento, sexo, uf, partido"
-			+ ", numeroDoGabinete, anexo, telefone, email)" 
+	public void addDeputy(ArrayList<Deputies> deputies) throws SQLException {
+		String sql = "insert into deputy(code, registration, registerCode, "
+			+ "civil_name, treatment_name, sex, federative_unit, political_party"
+			+ ", office_number, attachment, number, email)" 
 			+ "values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 ```
-In parameters, the line breaker (if necessary) must be after a comma.
 
-[AJUSTAR]
+In parameters, the line breaker (if necessary) must be after a comma.
 
 ```java
     public static org.apache.axis.encoding.Serializer getSerializer(java.lang.String mechType, 
@@ -206,41 +207,22 @@ In parameters, the line breaker (if necessary) must be after a comma.
 
 The comments must be initialized first with capital letter. At their end, it must be add a "." to indicate its end. 
 
-[AJUSTAR]
-
 ```java
 /* Class model of "deputy".
  * Responsible for storing the attributes of a deputy, 
  * as well as their methods.
 */
-public class Deputy {
-    .
-    .
-    .
-}
 ```
 
 To document a method or a class, you must use the type "/** and */".
-
-[AJUSTAR]
 
 ```java
     /** 
      * Get Custom Serializer. 
      */
-    public static org.apache.axis.encoding.Serializer getSerializer(
-           java.lang.String mechType, 
-           java.lang.Class _javaType,  
-           javax.xml.namespace.QName _xmlType) {
-        return 
-          new  org.apache.axis.encoding.ser.BeanSerializer(
-            _javaType, _xmlType, typeDesc);
-    }
 ```
 
 in case of more than 2 lines, each line, instead of the first and the last, must begin with " * ". 
-
-[AJUSTAR]
 
 ```java
     /**
@@ -248,27 +230,10 @@ in case of more than 2 lines, each line, instead of the first and the last, must
      * If this service has no port for the given interface,
      * then ServiceException is thrown.
      */
-    public java.rmi.Remote getPort(Class serviceEndpointInterface) throws javax.xml.rpc.ServiceException {
-        try {
-            if (br.gov.camara.www.SitCamaraWS.Deputados.DeputadosSoap.class.isAssignableFrom(serviceEndpointInterface)) {
-                br.gov.camara.www.SitCamaraWS.Deputados.DeputadosSoapStub _stub = new br.gov.camara.www.SitCamaraWS.Deputados.DeputadosSoapStub(new java.net.URL(DeputadosSoap_address), this);
-                _stub.setPortName(getDeputadosSoapWSDDServiceName());
-                return _stub;
-            }
-        }
-        catch (java.lang.Throwable t) {
-            throw new javax.xml.rpc.ServiceException(t);
-        }
-        throw new javax.xml.rpc.ServiceException("There is no stub implementation for the interface:  " + (serviceEndpointInterface == null ? "null" : serviceEndpointInterface.getName()));
-    }
 ```
-
 
 For comments of a variable, simple technical annotations or to elucidate a certain part of the code must use " // " for short comments and for a long comment write block commentary " /** " and " */ " and each line, instead of the first and the last, must begin with " * ".
 
-[AJUSTAR]
-
 ```java
 // Use to get a proxy class for DeputadosSoap
-    private java.lang.String DeputadosSoap_address = "http://www.camara.gov.br/SitCamaraWS/Deputados.asmx";
 ```
