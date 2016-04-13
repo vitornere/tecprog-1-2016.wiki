@@ -2,8 +2,8 @@
 
 ##1. Introduction:
 
-This document aims to standardize the encoding of WebSite "SisResr". 
-The development language is Java for Web, however the application of programming techniques will be limited to the Java code.
+This document aims to standardize the encoding of "SisResr" and "Sistema OO de Drogaria". 
+The development language is Java.
 
 ##2. Language:
 
@@ -185,13 +185,17 @@ Each attribution, with the operator '=' must be followed with an unitary space b
 ####10.4 Line Breakers
 
 Instructions that break the line must be aligned with the operator '+' in the next line.
- 
+
+[NOVO]
 ```java
-	public void addDeputy(ArrayList<Deputies> deputies) throws SQLException {
-		String sql = "insert into deputy(code , registration , registerCode , "
-			+ "civil_name , treatment_name , sex , federative_unit , political_party , "
-			+ "office_number , attachment , number , email)" 
-			+ "values (? , ? , ? , ? , ? , ? , ? , ? , ? , ? , ? , ?)";
+private String select_id_professor(Professor p){
+	return "SELECT id_professor FROM professor WHERE " +
+		"professor.name = \"" + p.getName() + "\" and " +
+		"professor.cpf = \"" + p.getCpf() + "\" and " +
+		"professor.phone = \"" + p.getPhone() + "\" and " +
+		"professor.email = \"" + p.getEmail() + "\" and " +
+		"professor.registration = \"" + p.getRegistration() + "\"";
+}
 ```
 
 In parameters, the line breaker (if necessary) must be after a comma.
@@ -228,12 +232,12 @@ To document a method or a class, you must use the type "/** and */".
 
 in case of more than 2 lines, each line, instead of the first and the last, must begin with " * ". 
 
+[NOVO]
 ```java
-    /**
-     * For the given interface, get the stub implementation.
-     * If this service has no port for the given interface,
-     * then ServiceException is thrown.
-     */
+/**
+* The vector obtained by this method must be converted
+* to vector type that might be used, if necessary.
+* */
 ```
 
 For comments of a variable, simple technical annotations or to elucidate a certain part of the code must use " // " for short comments and for a long comment write block commentary " /** " and " */ " and each line, instead of the first and the last, must begin with " * ".
