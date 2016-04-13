@@ -83,7 +83,6 @@ public class Client {
 ```
 ##7. Attributes:
 
-####7.1 Variables
 * The attributes must have qualifiers access "private";
 * Attribute names must be representative (no abbreviation);
 * They can't have special characters.
@@ -98,7 +97,7 @@ public class Client {
         protected String registration;
 ```
 
-####7.2 Constant
+####7.1 Constant
 Constants should be created without abbreviations and with capital letters;
 The name of the variable should represent the meaning of vairavel in question;
 It should be created only by a constant line. In case of constant names with two names, 
