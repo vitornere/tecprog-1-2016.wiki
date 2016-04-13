@@ -81,6 +81,27 @@ public class Client {
 	/* Class code. */
 }
 ```
+
+##8. Methods:
+
+* The methods should open keys always in the same line of the method signature;
+* Every comma within the parameter should have a space before and after;
+* Main methods
+ * The main methods are accessor methods;
+ * Access qualifiers should be "private";
+ * To compound words, the first letter of each word should be capitalized, with the exception of the first.
+* Helper methods
+ * To compound words, the first letter of each word should be capitalized, with the exception of the first;
+ * Access qualifiers must be "public" or "protected".
+
+[NOVO]
+```java
+	public Cliente(String name, String cpf, String registration,
+			String phone, String email){
+	 /* Methods code. */
+	}
+```
+
 ##7. Attributes:
 
 * The attributes must have qualifiers access "private";
@@ -104,26 +125,6 @@ they need to be separated with the underscore.
 [NOVO]
 ```java
 	private final String INVALID_NAME = "Nome Invalido.";
-```
-
-##8. Methods:
-
-* The methods should open keys always in the same line of the method signature;
-* Every comma within the parameter should have a space before and after;
-* Main methods
- * The main methods are accessor methods;
- * Access qualifiers should be "private";
- * To compound words, the first letter of each word should be capitalized, with the exception of the first.
-* Helper methods
- * To compound words, the first letter of each word should be capitalized, with the exception of the first;
- * Access qualifiers must be "public" or "protected".
-
-[NOVO]
-```java
-	public Cliente(String name, String cpf, String registration,
-			String phone, String email){
-	 /* Methods code. */
-	}
 ```
 
 ##9. Keys & Indent:
