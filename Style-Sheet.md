@@ -117,10 +117,9 @@ It should be created only by a constant line.
  * Access qualifiers must be "public" or "protected".
 
 ```java
-public Deputy (int parliamentary_code , int registration , int registerCode , 
-              String civil_name , String treatment_name , String sex , 
-              String federative_unit , String political_party , String office_number , 
-              String attachment , String number , String email) {
+public Deputy (int parliamentary_code , int registration , int registerCode , String civil_name , 
+               String treatment_name , String sex , String federative_unit , String political_party ,
+               String office_number , String attachment , String number , String email) {
 	 /* Methods code. */
 }
 ```
