@@ -118,7 +118,7 @@ public class Client {
         protected String registration;
 ```
 
-####7.1 Constant
+####8.1 Constant
 It should be created without abbreviation and the name should represent the meaning of the variale, as said above, but constants should be created with capital letters and in case of constant names with two names, 
 they need to be separated with the underscore.
 
