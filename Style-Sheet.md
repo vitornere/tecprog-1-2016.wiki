@@ -2,7 +2,7 @@
 
 ##1. Introduction:
 
-This document aims to standardize the encoding of WebSite "Chamada Parlamentar". 
+This document aims to standardize the encoding of WebSite "SisResr". 
 The development language is Java for Web, however the application of programming techniques will be limited to the Java code.
 
 ##2. Language:
