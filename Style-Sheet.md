@@ -188,10 +188,10 @@ Instructions that break the line must be aligned with the operator '+' in the ne
  
 ```java
 	public void addDeputy(ArrayList<Deputies> deputies) throws SQLException {
-		String sql = "insert into deputy(code, registration, registerCode, "
-			+ "civil_name, treatment_name, sex, federative_unit, political_party"
-			+ ", office_number, attachment, number, email)" 
-			+ "values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+		String sql = "insert into deputy(code , registration , registerCode , "
+			+ "civil_name , treatment_name , sex , federative_unit , political_party , "
+			+ "office_number , attachment , number , email)" 
+			+ "values (? , ? , ? , ? , ? , ? , ? , ? , ? , ? , ? , ?)";
 ```
 
 In parameters, the line breaker (if necessary) must be after a comma.
