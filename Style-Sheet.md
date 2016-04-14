@@ -225,7 +225,13 @@ import java.util.Vector;
 ```
 Drugstore System:
 ```java
+package DrugstoreSystem.Entities.Person;
 
+import java.util.ArrayList;
+import java.util.Scanner;
+
+import entities.Box;
+import entities.Medicament;
 ```
 
 ####9.3 Blank Spaces
@@ -268,7 +274,12 @@ private String select_id_professor(Professor p){
 
 Drugstore System:
 ```java
-
+	public void medicamentList() {
+		System.out.println("The Registry Medicament" + 
+                                    this.idMedicament + 
+                                    " �:" + 
+                                    medicament.nameMedicament);
+	}
 ```
 
 In parameters, the line breaker (if necessary) must be after a comma.
