@@ -2,7 +2,7 @@
 
 ##1. Introduction:
 
-This document aims to standardize the encoding of "SisResr" and "Sistema OO de Drogaria". 
+This document aims to standardize the encoding of "SisResr" and "Drugstore System". 
 The development language is Java.
 
 ##2. Language:
