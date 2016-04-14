@@ -54,18 +54,18 @@ public class Clerk extends Person {
 
 The package name has the struct:
 
-_nameOfApplication.Layer.ClassName_
+nameOfApplication.Layer.ClassName
 
-The use should be avoided *.
+It is important remind that it can never start the name of a package with special characters ( @ , #, $ , % , & , * , _ ) or number.
 
 SisResr:
 ```java
-package SisRes.Model.Reserve;
+package sisRes.Model.Reserve;
 ```
 
 Drugstore System:
 ```java
-package DrugstoreSystem.Swing.Box;
+package drugstoreSystem.Swing.Box;
 ```
 
 ##5. Import:
