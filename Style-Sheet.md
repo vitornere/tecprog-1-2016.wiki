@@ -240,8 +240,8 @@ package drugstoreSystem.Entities.Person;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import entities.Box;
-import entities.Medicament;
+import Entities.Box;
+import Entities.Medicament;
 ```
 
 ####9.3 Blank Spaces
