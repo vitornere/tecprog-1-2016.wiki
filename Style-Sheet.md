@@ -34,9 +34,20 @@ public class StudentDAO {
 		}
 ```
 
-Sistema OO de Drogaria:
-```java
+System Drugstore:
 
+```java
+package entities;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+import entities.Box;
+import entities.Medicament;
+
+public class Clerk extends Person {
+[...]
+}
 ```
 
 ##4. Package:
@@ -52,7 +63,7 @@ SisResr:
 package SisRes.Model.Reserve;
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -71,7 +82,7 @@ import Exception.PatrimonyException;
 import Model.Class;
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -96,7 +107,7 @@ public class Client {
 }
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -121,7 +132,7 @@ SisResr:
 	}
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -142,7 +153,7 @@ SisResr:
         protected String registration;
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -156,7 +167,7 @@ SisResr:
 	private final String INVALID_NAME = "Nome Invalido.";
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -177,7 +188,7 @@ for(int i = 0; i < 3; i++){
 }
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -194,7 +205,7 @@ import java.sql.SQLException;
 import java.util.Vector;
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -217,7 +228,7 @@ for(int i = 0; i < 3; i++){
 }
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -237,7 +248,7 @@ private String select_id_professor(Professor p){
 }
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -252,7 +263,7 @@ SisResr:
 	}
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
@@ -269,7 +280,7 @@ SisResr:
 * /
 ```
 
-Sistema OO de Drogaria:
+System Drugstore:
 ```java
 
 ```
