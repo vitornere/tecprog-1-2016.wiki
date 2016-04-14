@@ -19,7 +19,7 @@ The entire project file content must be named in English and the name of the Jav
 
 SisResr:
 ```java
-package SisRes.Persistence.StudentDAO;
+package sisRes.Persistence.StudentDAO;
 
 import model.Student;
 
@@ -37,7 +37,7 @@ public class StudentDAO {
 Drugstore System:
 
 ```java
-package DrugstoreSystem.Entities.Person;
+package drugstoreSystem.Entities.Person;
 
 import java.util.ArrayList;
 import java.util.Scanner;
