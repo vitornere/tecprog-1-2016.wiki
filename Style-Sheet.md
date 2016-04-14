@@ -42,8 +42,8 @@ package DrugstoreSystem.Entities.Person;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import entities.Box;
-import entities.Medicament;
+import Entities.Box;
+import Entities.Medicament;
 
 public class Clerk extends Person {
 /* Class code. */
@@ -107,14 +107,14 @@ The functional order of the components of the class are:
 SisResr:
 ```java
 public class Client {
-	/* Class code. */
+    /* Class code. */
 }
 ```
 
 Drugstore System:
 ```java
 public class Box extends JFrame {
-	/* Class code. */
+    /* Class code. */
 }
 ```
 
@@ -132,20 +132,20 @@ public class Box extends JFrame {
 
 SisResr:
 ```java
-	public Client(String nameClient , String cpfClient , String registrationClient ,
-		      String phoneClient , String emailClient){
-	 /* Methods code. */
-	}
+public Client(String nameClient , String cpfClient , String registrationClient ,
+                String phoneClient , String emailClient){
+    /* Methods code. */
+}
 ```
 
 Drugstore System:
 ```java
-	public Clerk(String identityPerson , String cpfPerson , int digitCpfPerson , 
-                     String namePerson , String lastNamePerson , String addressPerson , 
-                     String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
-                     int registrationClerk , int commissionFactorClerk , int workedHours) {
-	 /* Methods code. */
-	}
+public Clerk(String identityPerson , String cpfPerson , int digitCpfPerson , 
+                String namePerson , String lastNamePerson , String addressPerson , 
+                String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
+                int registrationClerk , int commissionFactorClerk , int workedHours) {
+    /* Methods code. */
+}
 ```
 
 ##8. Attributes:
@@ -157,24 +157,24 @@ Drugstore System:
 
 SisResr:
 ```java
-        private String nameClient;
-        private String cpfClient;
-        private String phoneClient;
-        private String emailClient;
-        protected String registrationClient;
+private String nameClient;
+private String cpfClient;
+private String phoneClient;
+private String emailClient;
+protected String registrationClient;
 ```
 
 Drugstore System:
 ```java
-	private String identityPerson;
-	private String cpfPerson;
-	private int digitCpfPerson;
-	private String namePerson;
-	private String lastNamePerson;
-	private String addressPerson;
-	private String phonePerson;
-	private static double paymentConfirmationForPerson; // Polymorphism.
-	private double salary; // Abstract Class
+private String identityPerson;
+private String cpfPerson;
+private int digitCpfPerson;
+private String namePerson;
+private String lastNamePerson;
+private String addressPerson;
+private String phonePerson;
+private static double paymentConfirmationForPerson; 
+private double salary; 
 ```
 
 ####8.1 Constant
@@ -183,12 +183,12 @@ they need to be separated with the underscore.
 
 SisResr:
 ```java
-	private final String INVALID_NAME = "Invalid Name.";
+private final String INVALID_NAME = "Invalid Name.";
 ```
 
 Drugstore System:
 ```java
-
+//nothing found
 ```
 
 ##9. Keys & Indent:
@@ -200,16 +200,26 @@ All keys must be in the same line of command. The value of a tab must be equival
 SisResr:
 ```java
 for(int i = 0; i < 3; i++){
-	if(i == 0){
-	}
-	else{
-	}	
+    if(i == 0){
+    }
+    else{
+    }
 }
 ```
 
 Drugstore System:
 ```java
+Public class Medicine extends Product {
 
+    protected String type; // Tablets, liquid etc.
+    protected String dosage;
+    protected Registro registration;
+
+    Medicine[] medicine = {};
+    Scanner scanner = new Scanner(System.in);
+    private int codeExclusion = 0;
+    private int medicineExclusionConfirmation = 0;
+}
 ```
 
 ####9.2 Blank Lines
@@ -241,20 +251,23 @@ Each attribution, with the operator '=' must be followed with an unitary space b
 SisResr:
 ```java
 for(int i = 0; i < 3; i++){
-	if(i == 0){
-		defaultDate += now[i].substring(0, 
-		        now[i].length() - pieces[i].length()) + pieces[i];
-        }
-	else{
-		defaultDate +=  "/" + now[i].substring(0, 
-			now[i].length() - pieces[i].length()) + pieces[i];
-	}	
+    if(i == 0){
+        defaultDate += now[i].substring(0, 
+               now[i].length() - pieces[i].length()) + pieces[i];
+    }
+    else{
+        defaultDate +=  "/" + now[i].substring(0, 
+               now[i].length() - pieces[i].length()) + pieces[i];
+     }	
 }
 ```
 
 Drugstore System:
 ```java
-
+    Medicine[] medicine = {};
+    Scanner scanner = new Scanner(System.in);
+    private int codeExclusion = 0;
+    private int medicineExclusionConfirmation = 0;
 ```
 ####9.4 Line Breakers
 
@@ -263,22 +276,22 @@ Instructions that break the line must be aligned with the operator '+' in the ne
 SisResr:
 ```java
 private String select_id_professor(Professor p){
-	return "SELECT id_professor FROM professor WHERE " +
-		"professor.name = \"" + p.getName() + "\" and " +
-		"professor.cpf = \"" + p.getCpf() + "\" and " +
-		"professor.phone = \"" + p.getPhone() + "\" and " +
-		"professor.email = \"" + p.getEmail() + "\" and " +
-		"professor.registration = \"" + p.getRegistration() + "\"";
+    return "SELECT id_professor FROM professor WHERE " +
+	"professor.name = \"" + p.getName() + "\" and " +
+	"professor.cpf = \"" + p.getCpf() + "\" and " +
+	"professor.phone = \"" + p.getPhone() + "\" and " +
+	"professor.email = \"" + p.getEmail() + "\" and " +
+	"professor.registration = \"" + p.getRegistration() + "\"";
 }
 ```
 
 Drugstore System:
 ```java
-	public void medicamentList() {
-		System.out.println("The Registry Medicament" + 
-                                    this.idMedicament + 
-                                    " �:" + 
-                                    medicament.nameMedicament);
+public void medicamentList() {
+    System.out.println("The Registry Medicament" + 
+                this.idMedicament + 
+                " é:" + 
+                medicament.nameMedicament);
 	}
 ```
 
@@ -286,14 +299,16 @@ In parameters, the line breaker (if necessary) must be after a comma.
 
 SisResr:
 ```java
-	public Client(String name, String cpf, String registration,
-			String phone, String email){
-	 /* Methods code. */
-	}
+public Client(String name, String cpf, String registration,
+		String phone, String email){
+     /* Methods code. */
+}
 ```
 Drugstore System:
 ```java
-
+public void registeringPerson(String rgPerson, String cpfPerson, int digitCpfperson, String namePerson,
+                                String lastNamePerson, String addressPerson, String phonePerson) {
+}
 ```
 
 ##10. Comments:
@@ -308,9 +323,9 @@ SisResr:
 * /
 ```
 
+For comments of a variable, simple technical annotations or to elucidate a certain part of the code must use " // " for short comments and for a long comment write block commentary " /** " and " */ " and each line, instead of the first and the last, must begin with " * ".
+
 Drugstore System:
 ```java
-
+protected String type; // Tablets, liquid etc.
 ```
-
-For comments of a variable, simple technical annotations or to elucidate a certain part of the code must use " // " for short comments and for a long comment write block commentary " /** " and " */ " and each line, instead of the first and the last, must begin with " * ".
