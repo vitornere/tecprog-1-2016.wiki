@@ -202,7 +202,7 @@ SisResr:
 for(int i = 0; i < 3; i++){
 	if(i == 0){
 	}
-	else {
+	else{
 	}	
 }
 ```
@@ -245,7 +245,7 @@ for(int i = 0; i < 3; i++){
 		defaultDate += now[i].substring(0, 
 		        now[i].length() - pieces[i].length()) + pieces[i];
         }
-	else {
+	else{
 		defaultDate +=  "/" + now[i].substring(0, 
 			now[i].length() - pieces[i].length()) + pieces[i];
 	}	
