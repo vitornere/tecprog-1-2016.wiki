@@ -34,7 +34,7 @@ public class StudentDAO {
 		}
 ```
 
-System Drugstore:
+Drugstore System:
 
 ```java
 package entities;
@@ -63,7 +63,7 @@ SisResr:
 package SisRes.Model.Reserve;
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -82,7 +82,7 @@ import Exception.PatrimonyException;
 import Model.Class;
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -107,7 +107,7 @@ public class Client {
 }
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -132,7 +132,7 @@ SisResr:
 	}
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -153,7 +153,7 @@ SisResr:
         protected String registration;
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -167,7 +167,7 @@ SisResr:
 	private final String INVALID_NAME = "Nome Invalido.";
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -188,7 +188,7 @@ for(int i = 0; i < 3; i++){
 }
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -204,8 +204,7 @@ package SisRes.Control.KeppClass;
 import java.sql.SQLException;
 import java.util.Vector;
 ```
-
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -228,7 +227,7 @@ for(int i = 0; i < 3; i++){
 }
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -248,7 +247,7 @@ private String select_id_professor(Professor p){
 }
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -262,8 +261,7 @@ SisResr:
 	 /* Methods code. */
 	}
 ```
-
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
@@ -280,7 +278,7 @@ SisResr:
 * /
 ```
 
-System Drugstore:
+Drugstore System:
 ```java
 
 ```
