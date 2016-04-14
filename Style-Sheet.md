@@ -37,7 +37,7 @@ public class StudentDAO {
 Drugstore System:
 
 ```java
-package entities;
+package DrugstoreSystem.Entities.Person;
 
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -46,7 +46,7 @@ import entities.Box;
 import entities.Medicament;
 
 public class Clerk extends Person {
-[...]
+/* Class code. */
 }
 ```
 
@@ -65,7 +65,7 @@ package SisRes.Model.Reserve;
 
 Drugstore System:
 ```java
-
+package DrugstoreSystem.Swing.Box;
 ```
 
 ##5. Import:
@@ -84,7 +84,11 @@ import Model.Class;
 
 Drugstore System:
 ```java
+import java.util.ArrayList;
+import java.util.Scanner;
 
+import entities.Box;
+import entities.Medicament;
 ```
 
 ##6. Class:
@@ -109,7 +113,9 @@ public class Client {
 
 Drugstore System:
 ```java
-
+public class Box extends JFrame {
+	/* Class code. */
+}
 ```
 
 ##7. Methods:
@@ -126,15 +132,20 @@ Drugstore System:
 
 SisResr:
 ```java
-	public Cliente(String name, String cpf, String registration,
-			String phone, String email){
+	public Client(String nameClient , String cpfClient , String registrationClient ,
+		      String phoneClient , String emailClient){
 	 /* Methods code. */
 	}
 ```
 
 Drugstore System:
 ```java
-
+	public Clerk(String identityPerson , String cpfPerson , int digitCpfPerson , 
+                     String namePerson , String lastNamePerson , String addressPerson , 
+                     String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
+                     int registrationClerk , int commissionFactorClerk , int workedHours) {
+	 /* Methods code. */
+	}
 ```
 
 ##8. Attributes:
@@ -146,16 +157,24 @@ Drugstore System:
 
 SisResr:
 ```java
-        private String name;
-        private String cpf;
-        private String phone;
-        private String email;
-        protected String registration;
+        private String nameClient;
+        private String cpfClient;
+        private String phoneClient;
+        private String emailClient;
+        protected String registrationClient;
 ```
 
 Drugstore System:
 ```java
-
+	private String identityPerson;
+	private String cpfPerson;
+	private int digitCpfPerson;
+	private String namePerson;
+	private String lastNamePerson;
+	private String addressPerson;
+	private String phonePerson;
+	private static double paymentConfirmationForPerson; // Polymorphism.
+	private double salary; // Abstract Class
 ```
 
 ####8.1 Constant
@@ -164,7 +183,7 @@ they need to be separated with the underscore.
 
 SisResr:
 ```java
-	private final String INVALID_NAME = "Nome Invalido.";
+	private final String INVALID_NAME = "Invalid Name.";
 ```
 
 Drugstore System:
