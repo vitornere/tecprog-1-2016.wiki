@@ -87,8 +87,8 @@ Drugstore System:
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import entities.Box;
-import entities.Medicament;
+import Entities.Box;
+import Entities.Medicine;
 ```
 
 ##6. Class:
@@ -133,14 +133,14 @@ public class Box extends JFrame {
 SisResr:
 ```java
 public Client(String nameClient , String cpfClient , String registrationClient ,
-                String phoneClient , String emailClient){
+                String phoneClient , String emailClient) {
     /* Methods code. */
 }
 ```
 
 Drugstore System:
 ```java
-public Clerk(String identityPerson , String cpfPerson , int digitCpfPerson , 
+public Clerk (String identityPerson , String cpfPerson , int digitCpfPerson , 
                 String namePerson , String lastNamePerson , String addressPerson , 
                 String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
                 int registrationClerk , int commissionFactorClerk , int workedHours) {
@@ -199,10 +199,10 @@ All keys must be in the same line of command. The value of a tab must be equival
 
 SisResr:
 ```java
-for(int i = 0; i < 3; i++){
-    if(i == 0){
+for(int i = 0; i < 3; i++) {
+    if(i == 0) {
     }
-    else{
+    else {
     }
 }
 ```
@@ -228,14 +228,14 @@ The variable declarations and methods must be separated each by a blank line. Be
 
 SisResr:
 ```java
-package SisRes.Control.KeppClass;
+package sisRes.Control.KeppClass;
 
 import java.sql.SQLException;
 import java.util.Vector;
 ```
 Drugstore System:
 ```java
-package DrugstoreSystem.Entities.Person;
+package drugstoreSystem.Entities.Person;
 
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -250,12 +250,12 @@ Each attribution, with the operator '=' must be followed with an unitary space b
 
 SisResr:
 ```java
-for(int i = 0; i < 3; i++){
-    if(i == 0){
+for(int i = 0; i < 3; i++) {
+    if(i == 0) {
         defaultDate += now[i].substring(0, 
                now[i].length() - pieces[i].length()) + pieces[i];
     }
-    else{
+    else {
         defaultDate +=  "/" + now[i].substring(0, 
                now[i].length() - pieces[i].length()) + pieces[i];
      }	
@@ -306,7 +306,7 @@ public Client(String name, String cpf, String registration,
 ```
 Drugstore System:
 ```java
-public void registeringPerson(String rgPerson, String cpfPerson, int digitCpfperson, String namePerson,
+public void registeringPerson(String identityPerson, String cpfPerson, int digitCpfperson, String namePerson,
                                 String lastNamePerson, String addressPerson, String phonePerson) {
 }
 ```
