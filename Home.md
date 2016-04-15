@@ -1,6 +1,6 @@
 # Programming Techniques
 
-#### "SisRES" and "Sistema OO de Drogaria"- Project Artifacts
+#### "SisRES" and "Drugstore System"- Project Artifacts
 
 >>[Style Sheet](https://github.com/vitornere/tecprog-1-2016/wiki/Style-Sheet)
 
