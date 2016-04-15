@@ -306,7 +306,7 @@ public Client(String name, String cpf, String registration,
 ```
 Drugstore System:
 ```java
-public void registeringPerson(String identityPerson, String cpfPerson, int digitCpfperson, String namePerson,
+public void registerPerson(String identityPerson, String cpfPerson, int digitCpfperson, String namePerson,
                                 String lastNamePerson, String addressPerson, String phonePerson) {
 }
 ```
