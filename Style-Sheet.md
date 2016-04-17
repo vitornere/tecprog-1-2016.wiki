@@ -132,7 +132,7 @@ public class Box extends JFrame {
 
 SisResr:
 ```java
-public Client(String nameClient , String cpfClient , String registrationClient ,
+public client(String nameClient , String cpfClient , String registrationClient ,
                 String phoneClient , String emailClient) {
     /* Methods code. */
 }
@@ -140,7 +140,7 @@ public Client(String nameClient , String cpfClient , String registrationClient ,
 
 Drugstore System:
 ```java
-public Clerk (String identityPerson , String cpfPerson , int digitCpfPerson , 
+public clerk (String identityPerson , String cpfPerson , int digitCpfPerson , 
                 String namePerson , String lastNamePerson , String addressPerson , 
                 String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
                 int registrationClerk , int commissionFactorClerk , int workedHours) {
