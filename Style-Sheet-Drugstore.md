@@ -201,3 +201,9 @@ For comments of a variable, simple technical annotations or to elucidate a certa
 ```java
 protected String type; // Tablets, liquid etc.
 ```
+
+##11. Exception:
+
+##12. Assert:
+
+##13.Test:
