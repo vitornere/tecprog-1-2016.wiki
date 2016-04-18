@@ -1,15 +1,17 @@
 # Programming Techniques
 
-#### "SisRES" and "Drugstore System"- Project Artifacts
 
->>[Style Sheet Drugstore](https://github.com/vitornere/tecprog-1-2016/wiki/Style-Sheet-Drugstore)
+#### Drugstore - Project Artifacts
 
->>[Variable List SisRES](https://github.com/vitornere/tecprog-1-2016/wiki/Variable-List-Drugstore)
+>>[Style Sheet](https://github.com/vitornere/tecprog-1-2016/wiki/Style-Sheet-Drugstore)
 
+>>[Variable List](https://github.com/vitornere/tecprog-1-2016/wiki/Variable-List-Drugstore)
 
->>[Style Sheet SisRES](https://github.com/vitornere/tecprog-1-2016/wiki/Style-Sheet-SisRES)
+#### SisRES - Project Artifacts
 
->>[Variable List SisRES](https://github.com/vitornere/tecprog-1-2016/wiki/Variable-List-SisRES)
+>>[Style Sheet](https://github.com/vitornere/tecprog-1-2016/wiki/Style-Sheet-SisRES)
+
+>>[Variable List](https://github.com/vitornere/tecprog-1-2016/wiki/Variable-List-SisRES)
 
 ### Project Team:
 
