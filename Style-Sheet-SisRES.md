@@ -2,7 +2,7 @@
 
 ##1. Introduction:
 
-This document aims to standardize the encoding of "SisResr". 
+This document aims to standardize the encoding of "SisRES". 
 The development language is Java.
 
 ##2. Language:
@@ -202,3 +202,9 @@ For comments of a variable, simple technical annotations or to elucidate a certa
 ```java
 
 ```
+
+##11. Exception
+
+##12. Assert
+
+##13.Test
