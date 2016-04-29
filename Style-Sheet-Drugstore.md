@@ -88,10 +88,10 @@ public class Box extends JFrame {
  * Access qualifiers must be "public" or "protected".
 
 ```java
-public clerk (String identityPerson , String cpfPerson , int digitCpfPerson , 
-                String namePerson , String lastNamePerson , String addressPerson , 
-                String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
-                int registrationClerk , int commissionFactorClerk , int workedHours) {
+public clerk(String identityPerson , String cpfPerson , int digitCpfPerson , 
+             String namePerson , String lastNamePerson , String addressPerson , 
+             String phonePerson , int passwordClerk , int drugstorePasswordClerk , 
+             int registrationClerk , int commissionFactorClerk , int workedHours) {
     /* Methods code. */
 }
 ```
@@ -174,9 +174,9 @@ Instructions that break the line must be aligned with the operator '+' in the ne
 ```java
 public void medicamentList() {
     System.out.println("The Registry Medicament" + 
-                this.idMedicament + 
-                " é:" + 
-                medicament.nameMedicament);
+                        this.idMedicament + 
+                        " é:" + 
+                        medicament.nameMedicament);
 	}
 ```
 
@@ -184,7 +184,7 @@ In parameters, the line breaker (if necessary) must be after a comma.
 
 ```java
 public void registerPerson(String identityPerson, String cpfPerson, int digitCpfperson, String namePerson,
-                                String lastNamePerson, String addressPerson, String phonePerson) {
+                           String lastNamePerson, String addressPerson, String phonePerson) {
 }
 ```
 
