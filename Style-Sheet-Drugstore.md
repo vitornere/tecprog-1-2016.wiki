@@ -217,13 +217,18 @@ try {
 A try-catch statement may also be followed by finally, which executes regardless of whether or not the try block has completed successfully.
 
 ```java
-try {
-    statements;
-} catch (ExceptionClass e) {
-    statements;
-} finally {
-    statements;
-}
+public static void main(String[] args) {
+		EventQueue.invokeLater(new Runnable() {
+			public void run() {
+				try {
+					Caixa frame = new Caixa();
+					frame.setVisible(true);
+				} catch (Exception e) {
+					e.printStackTrace();
+				}
+			}
+		});
+	}
 ```
 
 ##12. Exception:
