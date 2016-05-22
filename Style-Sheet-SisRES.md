@@ -207,23 +207,34 @@ For comments of a variable, simple technical annotations or to elucidate a certa
 A try-catch statement should have the following format:
 
 ```java
-try {
-    statements;
-} catch (ExceptionClass e) {
-     statements;
-}
-```
+public class ChangeClassroom extends PatrimonyRegistration {
 
-A try-catch statement may also be followed by finally, which executes regardless of whether or not the try block has completed successfully.
+	private int index2 = 0;
 
-```java
-try {
-    statements;
-} catch (ExceptionClass e) {
-    statements;
-} finally {
-    statements;
-}
+	public ChangeClassroom(java.awt.Frame parent, boolean modal, int index) {
+		super(parent, modal);
+		this.setTitle("Alterar");
+		this.setName("AlterarSala");
+		this.btnRegistration.setText("Alterar");
+		this.btnRegistration.setName("Alterar");
+		index2 = index;
+
+		try {
+
+			this.codeTxtField.setText(ManterSala.getInstance().getSalas_vet().get(index).getCode());
+			this.capacityTxtField.setText(ManterSala.getInstance().getSalas_vet().get(index).getCapacity());
+			this.discriptionTextArea.setText(ManterSala.getInstance().getSalas_vet().get(index).getDescription());
+			this.index2 = index;
+
+		} catch (PatrimonyException ex) {
+			JOptionPane.showMessageDialog(this, ex.getMessage(), "Erro", JOptionPane.ERROR_MESSAGE, null);
+		} catch (SQLException ex) {
+			JOptionPane.showMessageDialog(this, ex.getMessage(), "Erro", JOptionPane.ERROR_MESSAGE, null);
+		} catch (NullPointerException ex) {
+			JOptionPane.showMessageDialog(this, ex.getMessage(), "Erro", JOptionPane.ERROR_MESSAGE, null);
+		}
+
+	}
 ```
 
 ##12. Exception:
