@@ -1,1 +1,1 @@
-.
+[Variable List](https://docs.google.com/spreadsheets/d/1k0mF4XWXchpT6fmJtRTth7RdupfBDGecCGYSw7MGGnM/edit?usp=sharing)
