@@ -230,32 +230,4 @@ try {
 
 ##13. Assert:
 
-##14.Test:##11. Try-Catch
-
-A try-catch statement should have the following format:
-
-```java
-try {
-    statements;
-} catch (ExceptionClass e) {
-     statements;
-}
-```
-
-A try-catch statement may also be followed by finally, which executes regardless of whether or not the try block has completed successfully.
-
-```java
-try {
-    statements;
-} catch (ExceptionClass e) {
-    statements;
-} finally {
-    statements;
-}
-```
-
-##12. Exception:
-
-##13. Assert:
-
 ##14.Test:
