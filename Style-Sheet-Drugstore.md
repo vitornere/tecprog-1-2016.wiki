@@ -227,18 +227,11 @@ public static void main(String[] args) {
 The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following padão:
 
 ```java
-** Method to provider database connection
-* @return Connection - Current connection
-*/
-public Connection getConnection() throws SQLException {
-.
-.
-.
-         //Verify connect is successful
-         assert connction != null;
-.
-.
-.
-}
+public double paymentConfirmation() {
+ 		assert (paymentConfirmation() == PAYMENT_ACCEPTED || paymentConfirmation() == PAYMENT_NOT_ACCEPTED):"Confirmação "
+ 				+ "de Pagamento não condiz com o esperado.";
+  		if (this.getPaymentConfirmation() == PAYMENT_ACCEPTED) {
+  			return PAYMENT_ACCEPTED; 
+  		}
 ```
 ##14.Test:
