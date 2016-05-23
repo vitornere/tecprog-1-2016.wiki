@@ -251,7 +251,7 @@ public Connection getConnection() throws SQLException {
 .
 .
          //Verify connect is successful
-         assert connction != null;
+         assert connection != null;
 .
 .
 .
