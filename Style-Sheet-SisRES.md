@@ -240,7 +240,7 @@ public class ChangeClassroom extends PatrimonyRegistration {
 ##12. Exception:
 
 ##13. Assert:
-The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following padão:
+The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following default:
 
 ```java
 ** Method to provider database connection
