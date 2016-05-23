@@ -247,14 +247,14 @@ The statement should be used when the system encounters a problem that can cause
 * @return Connection - Current connection
 */
 public Connection getConnection() throws SQLException {
-.
-.
-.
+                      .
+                      .
+                      .
          //Verify connect is successful
          assert connection != null;
-.
-.
-.
+                      .
+                      .
+                      .
 }
 ```
 
