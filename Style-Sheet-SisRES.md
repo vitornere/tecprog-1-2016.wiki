@@ -240,5 +240,22 @@ public class ChangeClassroom extends PatrimonyRegistration {
 ##12. Exception:
 
 ##13. Assert:
+The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following padão:
+
+```java
+** Method to provider database connection
+* @return Connection - Current connection
+*/
+public Connection getConnection() throws SQLException {
+.
+.
+.
+         //Verify connect is successful
+         assert connction != null;
+.
+.
+.
+}
+```
 
 ##14.Test:
