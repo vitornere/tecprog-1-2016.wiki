@@ -224,7 +224,7 @@ public static void main(String[] args) {
 ##12. Exception:
 
 ##13. Assert:
-The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following padão:
+The statement should be used when the system encounters a problem that can cause failure of the activities. The statement must follow the following default:
 
 ```java
 public double paymentConfirmation() {
